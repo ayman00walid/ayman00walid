@@ -1,0 +1,5 @@
+Town Team Stock – PWA package
+
+ارفع كل محتويات هذا المجلد كما هي إلى استضافة تدعم HTTPS، ويفضل أن تكون الملفات في جذر الموقع أو مجلد مستقل. افتح رابط index.html من Chrome على Android؛ سيظهر زر «تثبيت Town Team Stock» عندما يسمح Chrome بالتثبيت. ومن iPhone افتح الرابط في Safari ثم مشاركة > إضافة إلى الشاشة الرئيسية.
+
+مهم: لا يمكن تفعيل تثبيت PWA من ملف HTML مرسل كمرفق واتساب أو من file://؛ يلزم رابط HTTPS. يجب إبقاء index.html وmanifest.webmanifest وsw.js ومجلد icons معًا في نفس المجلد.
